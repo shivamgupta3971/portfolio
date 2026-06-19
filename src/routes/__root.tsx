@@ -77,14 +77,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Shivam Gupta — AI/ML Engineer" },
+      {
+        name: "description",
+        content:
+          "Interactive 3D AI Lab portfolio of Shivam Gupta — computer vision, real-time systems, and scalable AI products.",
+      },
+      { name: "author", content: "Shivam Gupta" },
+      { property: "og:title", content: "Shivam Gupta — AI Lab Portfolio" },
+      {
+        property: "og:description",
+        content:
+          "Explore an interactive AI Lab: computer-vision projects, neural-network skill map, and live experiments.",
+      },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       {
