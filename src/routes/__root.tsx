@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Interactive 3D AI Lab portfolio of Shivam Gupta — computer vision, real-time systems, and scalable AI products.",
       },
       { name: "author", content: "Shivam Gupta" },
-      { property: "og:title", content: "Shivam Gupta — AI Lab Portfolio" },
+      { property: "og:title", content: "Shivam Gupta — AI/ML Engineer" },
       {
         property: "og:description",
         content:
@@ -92,6 +92,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Shivam Gupta — AI/ML Engineer" },
+      { name: "description", content: "An interactive 3D portfolio showcasing AI/ML and computer vision projects in a futuristic lab environment." },
+      { property: "og:description", content: "An interactive 3D portfolio showcasing AI/ML and computer vision projects in a futuristic lab environment." },
+      { name: "twitter:description", content: "An interactive 3D portfolio showcasing AI/ML and computer vision projects in a futuristic lab environment." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/Oivvvre01RSZY6g0MSkLUrubkBg1/social-images/social-1781885109225-Portfolio_2020_-_Konrad_Niedziela.webp" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/Oivvvre01RSZY6g0MSkLUrubkBg1/social-images/social-1781885109225-Portfolio_2020_-_Konrad_Niedziela.webp" },
     ],
     links: [
       {
